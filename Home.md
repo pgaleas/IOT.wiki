@@ -13,3 +13,4 @@ La estructura lógica del curso se compone de una parte práctica, en donde se r
 1. Taller LED
 2. Taller Servo
 3. Taller Sensor Temperatura
+4. Proyectos IoT UFRO
