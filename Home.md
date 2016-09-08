@@ -1,0 +1,15 @@
+# Curso de Internet de las Cosas (IoT)
+
+## Estructura del Curso
+
+La estructura lógica del curso se compone de una parte práctica, en donde se revisan los conceptos básicos asociados al tema IoT, y una parte práctica donde se ejecutarán tres mini-proyectos de aplicaciones IoT.
+
+### Parte Teórica
+1. Introducción : ¿Que es IoT?
+2. Microprocesadores y Sensores
+3. Plataformas IoT
+
+### Parte Práctica
+1. Taller LED
+2. Taller Servo
+3. Taller Sensor Temperatura
