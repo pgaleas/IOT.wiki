@@ -10,7 +10,7 @@ La estructura lógica del curso se compone de una parte práctica, en donde se r
 3. Plataformas IoT
 
 ### Parte Práctica
-1. Taller LED
+1. Taller LED [[doc](http://www.google.com)] [[code](https://github.com/pgaleas/IOT/blob/master/code/Arduino_Serial_USB.ino)]
 2. Taller Servo
 3. Taller Sensor Temperatura
 4. Proyectos IoT UFRO
