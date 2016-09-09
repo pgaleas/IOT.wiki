@@ -7,7 +7,7 @@ La estructura lógica del curso se compone de una parte práctica, en donde se r
 ### Parte Teórica
 1. Introducción : ¿Que es IoT? [[ppt](https://github.com/pgaleas/IOT/blob/master/docs/01%20-%20IoT%20-%20Introducion.pdf)]
 2. Microprocesadores y Sensores [ppt](https://github.com/pgaleas/IOT/blob/master/docs/02%20-%20IoT%20-%20Microprocesadores.pdf)]
-3. Plataformas IoT [[ppt]()]
+3. Plataformas IoT [[ppt](https://github.com/pgaleas/IOT/blob/master/docs/03%20-%20IoT%20-%20Plataformas.pdf)]
 
 ### Parte Práctica
 1. Investigación Plataformas IoT
