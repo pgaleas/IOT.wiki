@@ -1,4 +1,4 @@
-# Curso de Internet de las Cosas (IoT)
+# Curso : Introducción al Internet de las Cosas (IoT)
 
 ## Estructura del Curso
 
