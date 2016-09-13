@@ -14,4 +14,3 @@ La estructura lógica del curso se compone de una parte **teórica**, en donde s
 2. Taller LED [[doc](https://github.com/pgaleas/IOT/blob/master/docs/Taller%20Blynk%2001%20-%20LED.pdf)] [[code](https://github.com/pgaleas/IOT/blob/master/code/Arduino_Serial_USB.ino)]
 3. Taller Servo [[doc](https://github.com/pgaleas/IOT/blob/master/docs/Taller%20Blynk%2002%20-%20Servo.pdf)] [[code](https://github.com/pgaleas/IOT/blob/master/code/Blynk_Servo.ino)]
 4. Taller Sensor Temperatura [[doc](https://github.com/pgaleas/IOT/blob/master/docs/Taller%20Blynk%2003%20-%20TMP36.pdf)] [[code](https://github.com/pgaleas/IOT/blob/master/code/Blynk_TMP36.ino)]
-5. Proyectos IoT UFRO
